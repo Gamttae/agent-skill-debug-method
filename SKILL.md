@@ -1,6 +1,6 @@
 ---
 name: debug-method
-description: Debug systematically instead of guessing: reproduce first, read the first error, isolate what changed, test one hypothesis at a time, and verify the fix with the original failing case. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when something breaks and you do not know why, when a fix did not work, or when the same bug keeps coming back.
+description: "Debug systematically instead of guessing: reproduce first, read the first error, isolate what changed, test one hypothesis at a time, and verify the fix with the original failing case. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when something breaks and you do not know why, when a fix did not work, or when the same bug keeps coming back."
 ---
 
 # Debug method
